@@ -1,7 +1,7 @@
 <h2 align="center">欢迎欢迎 👋👋，i am 🦖 哈哈哈</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2600&pause=1600&color=269D91&center=true&vCenter=true&width=521&height=59&lines=Hi%2C+I%27m+konglong%F0%9F%A6%96%21;Free+AI+APIs+for+your+next+demo.;Building+superPM+for+product+managers."
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2600&pause=1600&color=269D91&center=true&vCenter=true&width=521&height=59&lines=Hi%2C+I%27m+konglong%F0%9F%A6%96%21;Free+AI+APIs+Free+Token+Free+LLM.;Building+superPM+for+product+managers."
        alt="你好，我是 konglong🦖！整理免费 AI API，做产品经理的 AI 工具 superPM。" />
 </p>
 
