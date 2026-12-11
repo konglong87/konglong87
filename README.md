@@ -10,7 +10,8 @@
 - 🌲 **薅羊毛 🐑🐑** ｜ [免费大模型 · 免费 API Key 申请入口](https://github.com/konglong87/free-AI-free-token)
 - 💬 **[superPM](https://github.com/konglong87/superPM)** ｜ 专为产品经理设计的 AI Skills，让AI梳理需求、写PRD，你来喝☕️咖啡☕️。
 
-### 📊 🦖动态🦖
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+### 📊  🦖动态🦖
 
 <p align="center">
   <picture>
