@@ -1,7 +1,7 @@
 <h2 align="center">欢迎欢迎 👋👋，i am 🦖 哈哈哈</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2600&pause=1600&color=269D91&center=true&vCenter=true&width=521&height=59&lines=Hi%2C+I%27m+konglong🦖%21;Free+AI+APIs+for+your+next+demo.;Building+superPM+for+product+managers."
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2600&pause=1600&color=269D91&center=true&vCenter=true&width=521&height=59&lines=Hi%2C+I%27m+konglong%F0%9F%A6%96%21;Free+AI+APIs+for+your+next+demo.;Building+superPM+for+product+managers."
        alt="你好，我是 konglong🦖！整理免费 AI API，做产品经理的 AI 工具 superPM。" />
 </p>
 
@@ -11,6 +11,8 @@
 - 💬 **[superPM](https://github.com/konglong87/superPM)** ｜ 专为产品经理设计的 AI Skills，让AI梳理需求、写PRD，你来喝☕️咖啡☕️。
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
+
 ### 📊  🦖动态🦖
 
 <p align="center">
