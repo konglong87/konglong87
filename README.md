@@ -12,7 +12,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
-
+<!--
 ### 📊  🦖动态🦖
 
 <p align="center">
@@ -31,7 +31,7 @@
          alt="🦖 公开仓库中的常用编程语言" />
   </picture>
 </p>
-
+-->
 <!--
 
 **konglong87/konglong87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
